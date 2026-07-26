@@ -1,0 +1,9 @@
+# VS Code
+.vscode/
+*.log
+*.tmp
+error_log
+*.sql
+config/database.php
+.env
+assets/uploads/
